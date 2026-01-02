@@ -114,7 +114,7 @@ connection_successful
 ## License & Author
 
 MIT License  
-Author: <REPLACE_AUTHOR>
+Author: https/github.com/SoulByte07/
 
 ## LinkedIn Summary
 
