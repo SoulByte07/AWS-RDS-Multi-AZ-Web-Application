@@ -92,8 +92,9 @@ connection_successful
 
 > Confirmed Multi-AZ RDS deployment and subnet group across AZs.
 
-![RDS Instance](./Assets/ScreenShots/rds-replace.png)
-![Subnet Group](./Assets/ScreenShots/subnet-replace.png)
+![RDS Instance](./Assets/ScreenShots/rds-1.png)
+![RDS Instance](./Assets/ScreenShots/rds-2.png)
+![Subnet Group](./Assets/ScreenShots/subnet.png)
 
 ### 2. Security Configuration
 
@@ -101,7 +102,7 @@ connection_successful
 
 > Verified only EC2 security group allowed to access RDS.
 
-![Security Group](./Assets/ScreenShots/security-group-replace.png)
+![Security Group](./Assets/ScreenShots/security-group.png)
 
 ### 3. Application Validation
 
@@ -109,12 +110,12 @@ connection_successful
 
 > Data submission and retrieval tested.
 
-![EC2 App](./Assets/ScreenShots/ec2-replace-instance.png)
+![EC2 App](./Assets/ScreenShots/ec2-instance.png)
 
 ## License & Author
 
 MIT License  
-Author: https/github.com/SoulByte07/
+Author: https://github.com/SoulByte07/
 
 ## LinkedIn Summary
 
