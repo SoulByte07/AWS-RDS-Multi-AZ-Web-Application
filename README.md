@@ -117,9 +117,4 @@ connection_successful
 MIT License  
 Author: https://github.com/SoulByte07/
 
-## LinkedIn Summary
 
-Built a highly available Amazon RDS MySQL setup integrated with a web application, showcasing secure networking and managed database services on AWS. This project highlights best practices for reliability and scalability in cloud-native architectures.
-
-**Hashtags:**  
-#AWS #RDS #CloudComputing #MySQL #DevOps #Portfolio
